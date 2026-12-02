@@ -1,0 +1,11 @@
+name = "ponto-quente-pedidos"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://O-TEU-SITE.pages.dev"
+WHATSAPP_PHONE_NUMBER_ID = ""
+STORE_WHATSAPP_NUMBER = ""
+WHATSAPP_TEMPLATE_NAME = ""
+WHATSAPP_TEMPLATE_LANG = "pt_PT"
+# O token NÃO vai aqui:  npx wrangler secret put WHATSAPP_TOKEN

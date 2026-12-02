@@ -1,0 +1,49 @@
+.checkout { padding-top: calc(var(--nav-h) + 36px); min-height: 80vh; background: var(--bg-2); }
+.checkout-title { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 24px; }
+.checkout-grid { display: grid; gap: 20px; grid-template-columns: 1fr; align-items: start; }
+.co-form { display: grid; gap: 16px; }
+.co-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 22px; display: grid; gap: 14px; }
+.co-card h2 { font-size: 1.25rem; }
+.sticky { position: static; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--bg-2); padding: 5px; border-radius: 999px; }
+.seg button { min-height: 46px; border: 0; background: none; border-radius: 999px; font-weight: 700; display: inline-flex; gap: 8px; align-items: center; justify-content: center; color: var(--muted); transition: background-color .25s, color .25s; }
+.seg button.is-on { background: var(--orange); color: var(--on-orange); box-shadow: 0 6px 14px -6px rgba(255, 107, 0, .7); }
+.fields { display: grid; gap: 16px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 700; font-size: .94rem; }
+.field input, .field select, .field textarea { width: 100%; min-height: 50px; padding: 12px 16px; background: var(--bg-2); border: 1.5px solid transparent; border-radius: var(--r-md); transition: border-color .2s, background-color .2s; }
+.field textarea { resize: vertical; min-height: 96px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); background: var(--surface); }
+.field.has-error input, .field.has-error select { border-color: #D1262C; }
+.field-hint { color: var(--muted); font-size: .82rem; }
+.field-err { color: #D1262C; font-size: .86rem; font-weight: 600; display: inline-flex; gap: 6px; align-items: center; }
+[data-theme='dark'] .field-err { color: #FF7A80; }
+.totals { margin: 0; display: grid; gap: 10px; }
+.totals > div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.totals dt { color: var(--muted); } .totals dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.totals-final { padding-top: 12px; border-top: 1px dashed var(--line); }
+.totals-final dt { color: var(--text); font-weight: 800; font-size: 1.1rem; }
+.totals-final dd { font-family: var(--font-display); font-size: 1.9rem; color: var(--accent-text); }
+.co-submit { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; overflow: hidden; }
+.notice { display: flex; gap: 10px; align-items: flex-start; font-size: .88rem; padding: 12px 14px; border-radius: var(--r-md); background: var(--glow); color: var(--text); }
+.notice svg { flex: none; color: var(--orange); margin-top: 2px; }
+.modal--review { width: min(100%, 560px); }
+.review-scroll { overflow-y: auto; padding: 26px 22px 12px; display: grid; gap: 16px; align-content: start; overscroll-behavior: contain; }
+.review-scroll h2 { font-size: 1.6rem; padding-right: 40px; }
+.review-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.review-items li { display: flex; justify-content: space-between; gap: 14px; }
+.review-items small { display: block; color: var(--muted); }
+.review-data { background: var(--bg-2); padding: 14px 16px; border-radius: var(--r-md); display: grid; gap: 4px; }
+.modal--review .modal-foot { justify-content: flex-end; }
+.done { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(22px, 5vw, 40px); display: grid; gap: 16px; justify-items: start; }
+.done h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.done-ic { width: 64px; height: 64px; border-radius: 50%; background: var(--orange); color: var(--ink); display: grid; place-items: center; }
+.done-ic.is-warn { background: #FFD6D8; color: #A3151B; }
+.done-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.msg-preview { margin: 0; width: 100%; background: var(--bg-2); border-radius: var(--r-md); padding: 16px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .82rem; white-space: pre-wrap; word-break: break-word; max-height: 300px; overflow: auto; }
+@media (min-width: 960px) {
+  .checkout-grid { grid-template-columns: 1fr 390px; gap: 28px; }
+  .sticky { position: sticky; top: 92px; }
+  .fields { grid-template-columns: 1fr 1fr; }
+  .fields .field:nth-child(n+3) { grid-column: 1 / -1; }
+}
